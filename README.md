@@ -1,5 +1,19 @@
 # macOS VPN Session Guard
 
+## 0.5.5 · Build 35 原生验证向导
+
+在已部署原生控制器的 Mac 上，用验证向导开始和结束临时 VPN 保护会话。点击「开始保护」后，穿梭动画会伴随验证过程。控制器核验通过后，Claude 和 OpenBot 分别亮绿灯，由用户点选打开。窗口底部的列车自动沿高架行驶。
+
+[下载 Build 35 原生升级包与界面源码](https://github.com/Peter-wong78/Easy-way-to-aviod-be-blocked-from-claude/releases/tag/v0.5.5-build35) · [观看约 11 秒的窗口实录](https://github.com/Peter-wong78/Easy-way-to-aviod-be-blocked-from-claude/releases/download/v0.5.5-build35/VerifyWizard-Build35-demo.mp4)
+
+![Build 35 验证向导的双绿灯和高架列车](verify-wizard-build35.jpg)
+
+截图和实录使用测试窗口演示核验成功后的界面。实际会话的两盏灯以本机控制器当次核验的结果为准。
+
+**已有原生向导的用户**可按发布页核对支持的旧版本，先保存工作、结束保护并还原网络，再退出旧面板。升级工具会检查旧版签名，并从原先的应用包读取匹配的控制器资源。具体安装、核验和回退步骤见升级包内的说明。
+
+**使用 0.1.0 命令行版或首次安装的用户**请看下方独立候选版。它使用另一套控制器，目前没有从该版本直接升级到 Build 35 的安装程序。
+
 ## 0.1.0 · LetsVPN 安装候选版
 
 [查看预发布和下载附件](https://github.com/Peter-wong78/Easy-way-to-aviod-be-blocked-from-claude/releases/tag/v0.1.0-letsvpn) · 含 macOS 安装包、完整源码、使用说明及 SHA-256 校验值。
